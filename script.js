@@ -819,7 +819,7 @@ Object.assign(translations.de, {
   cvToday: "heute",
   cvMscTitle: "M.Sc. Informatik",
   cvMscOrg: "LMU München",
-  cvMscText: "Schwerpunkte Systems, Embedded und Security. Ausgewählte Module:",
+  cvMscText: "Schwerpunkt auf parallelen und verteilten Systemen sowie IT-Security. Module (Auswahl, teils laufend):",
   cvBscTitle: "B.Sc. Angewandte Informatik",
   cvBscOrg: "HTWG Konstanz · Vertiefung Embedded Systems",
   cvBsc1: "Bachelorarbeit: automatisierte Bewertung von Chatnachrichten mit klassischen ML-Modellen und LLM-gestützter Datenerweiterung",
@@ -950,7 +950,7 @@ Object.assign(translations.en, {
   cvToday: "present",
   cvMscTitle: "M.Sc. Computer Science",
   cvMscOrg: "LMU Munich",
-  cvMscText: "Focus on systems, embedded and security. Selected modules:",
+  cvMscText: "Focus on parallel and distributed systems and IT security. Modules (selection, some in progress):",
   cvBscTitle: "B.Sc. Applied Computer Science",
   cvBscOrg: "HTWG Konstanz · Specialisation: Embedded Systems",
   cvBsc1: "Thesis: automated rating of chat messages using classical ML models and LLM-based data augmentation",
@@ -1014,13 +1014,13 @@ Object.assign(translations.de, {
  "skRowTools": "Tools",
  "ctaText": "Ich suche ab sofort eine Werkstudentenstelle in München (bis 16 h/Woche), gerne in IT, Softwareentwicklung, Embedded oder Security.",
  "cvMscDate": "04/2026 – 09/2028 (vsl.)",
- "cvMscText": "Schwerpunkt Systems & Security. Ausgewählte Module:",
+ "cvMscText": "Schwerpunkt auf parallelen und verteilten Systemen sowie IT-Security. Module (Auswahl, teils laufend):",
  "cvBsc1": "Bachelorarbeit: ML-Pipeline zur Bewertung von Chatnachrichten (scikit-learn, Sentence Transformers, synthetische Daten mit Gemma 3 via Ollama)",
  "cvBsc2": "Embedded-Labore: MSP430 in C und Assembler, UART/SPI/I²C, Embedded Linux auf dem Raspberry Pi, VHDL für FPGAs",
  "cvBsc3": "Tutor für Digitaltechnik (WiSe 2024/25)",
  "cvBsc4": "Teamprojekt flowculate (Note 1,0): Frontend in Next.js und TypeScript",
  "cvLvlEn": "C1",
- "cvLvlFr": "Grundkenntnisse"
+ "cvLvlFr": "A2"
 });
 Object.assign(translations.en, {
  "heroLead": "I build software close to the hardware: firmware for NAND flash controllers, microcontrollers in C and assembly, parallel systems. In my Master's at LMU Munich I'm going deeper into systems and security.",
@@ -1049,13 +1049,13 @@ Object.assign(translations.en, {
  "skRowTools": "Tools",
  "ctaText": "I'm looking for a working-student role in Munich starting now (up to 16 h/week), ideally in IT, software development, embedded or security.",
  "cvMscDate": "04/2026 – 09/2028 (expected)",
- "cvMscText": "Focus on systems & security. Selected modules:",
+ "cvMscText": "Focus on parallel and distributed systems and IT security. Modules (selection, some in progress):",
  "cvBsc1": "Thesis: ML pipeline for rating chat messages (scikit-learn, Sentence Transformers, synthetic data with Gemma 3 via Ollama)",
  "cvBsc2": "Embedded labs: MSP430 in C and assembly, UART/SPI/I²C, embedded Linux on the Raspberry Pi, VHDL for FPGAs",
  "cvBsc3": "Tutor for digital logic (winter 2024/25)",
  "cvBsc4": "Team project flowculate (grade 1.0): frontend in Next.js and TypeScript",
  "cvLvlEn": "C1",
- "cvLvlFr": "basic"
+ "cvLvlFr": "A2"
 });
 
 // ============================================
