@@ -98,7 +98,7 @@ Im HTML nutzt du dann:
 Das Kontaktformular verwendet **FormSubmit.co**.
 
 ### Wichtige Einstellungen:
-- **E-Mail Adresse**: `marcel.richter.fn@gmx.de`
+- **E-Mail Adresse**: `marcel.ric@gmx.de`
 - **Redirect nach Erfolg**: `danke.html`
 - **Honeypot** gegen Spam aktiviert
 - **Captcha** deaktiviert (via `_captcha=false`)
@@ -275,7 +275,7 @@ https://ma161ric.github.io/Ma161ric/
 ## 📞 Support
 
 Bei Fragen oder Problemen:
-- E-Mail: marcel.richter.fn@gmx.de
+- E-Mail: marcel.ric@gmx.de
 - LinkedIn: https://www.linkedin.com/in/marcel-ric/
 
 ---

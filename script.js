@@ -806,7 +806,7 @@ Object.assign(translations.de, {
   skRowToolsSub: "Alltag und Projekte",
 
   ctaTitle: "Lass uns sprechen",
-  ctaText: "Ich suche eine Werkstudentenstelle in München, am liebsten in Embedded, Firmware oder Security.",
+  ctaText: "Ich suche eine Werkstudentenstelle in München, gerne in IT, Softwareentwicklung, Embedded oder Security.",
   ctaBtn: "Nachricht schreiben",
 
   // Lebenslauf
@@ -938,7 +938,7 @@ Object.assign(translations.en, {
   skRowToolsSub: "Day-to-day and projects",
 
   ctaTitle: "Let's talk",
-  ctaText: "I'm looking for a working-student role in Munich, ideally in embedded, firmware or security.",
+  ctaText: "I'm looking for a working-student role in Munich, ideally in IT, software development, embedded or security.",
   ctaBtn: "Send a message",
 
   cvTitle: "Curriculum Vitae",
@@ -1012,7 +1012,7 @@ Object.assign(translations.de, {
  "skRowSec": "Security",
  "skRowSecSub": "Grundlagen",
  "skRowTools": "Tools",
- "ctaText": "Ich suche ab sofort eine Werkstudentenstelle in München (bis 16 h/Woche), am liebsten in Embedded, Firmware oder Security.",
+ "ctaText": "Ich suche ab sofort eine Werkstudentenstelle in München (bis 16 h/Woche), gerne in IT, Softwareentwicklung, Embedded oder Security.",
  "cvMscDate": "04/2026 – 09/2028 (vsl.)",
  "cvMscText": "Schwerpunkt Systems & Security. Ausgewählte Module:",
  "cvBsc1": "Bachelorarbeit: ML-Pipeline zur Bewertung von Chatnachrichten (scikit-learn, Sentence Transformers, synthetische Daten mit Gemma 3 via Ollama)",
@@ -1047,7 +1047,7 @@ Object.assign(translations.en, {
  "skRowSec": "Security",
  "skRowSecSub": "Fundamentals",
  "skRowTools": "Tools",
- "ctaText": "I'm looking for a working-student role in Munich starting now (up to 16 h/week), ideally in embedded, firmware or security.",
+ "ctaText": "I'm looking for a working-student role in Munich starting now (up to 16 h/week), ideally in IT, software development, embedded or security.",
  "cvMscDate": "04/2026 – 09/2028 (expected)",
  "cvMscText": "Focus on systems & security. Selected modules:",
  "cvBsc1": "Thesis: ML pipeline for rating chat messages (scikit-learn, Sentence Transformers, synthetic data with Gemma 3 via Ollama)",
