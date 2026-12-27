@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bachelorarbeit: Chatnachrichten bewerten | Marcel Richter</title>
+  <meta name="description" content="Bachelorarbeit: ML-Modelle bewerten 2.591 Chatnachrichten nach 20 Kriterien, und warum LLM-Trainingsdaten dabei schaden.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23312e81'/><text x='50' y='65' font-size='48' font-weight='bold' fill='%23818cf8' text-anchor='middle' font-family='Arial, sans-serif'>MR</text></svg>">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="header-placeholder"></div>
+
+  <!-- Main Content -->
+  <main class="content">
+    <article class="project-detail project-wide">
+      <header class="project-header">
+        <h1 data-i18n="thH1">Mehr Trainingsdaten vom LLM? Hier hat es geschadet.</h1>
+        <p class="project-oneliner" data-i18n="thOne">Bachelorarbeit: ML-Modelle bewerten Chatnachrichten aus Studierendenprojekten.</p>
+        <dl class="project-facts">
+          <div><dt data-i18n="thRoleL">Art</dt><dd data-i18n="thRoleV">Bachelorarbeit, HTWG Konstanz</dd></div>
+          <div><dt data-i18n="thTimeL">Zeitraum</dt><dd data-i18n="thTimeV">10/2025 – 02/2026</dd></div>
+          <div><dt data-i18n="thDataL">Daten</dt><dd data-i18n="thDataV">2.591 Nachrichten, 20 Kriterien</dd></div>
+          <div><dt data-i18n="thTechL">Technik</dt><dd data-i18n="thTechV">Python, scikit-learn, Ollama</dd></div>
+        </dl>
+      </header>
+
+
+      <section class="project-section">
+        <h2 data-i18n="thProblemH">Frage</h2>
+        <p data-i18n="thProblem">In Softwareprojekten an der Hochschule läuft viel Teamarbeit über Chat. Lehrende bewerten diese Nachrichten von Hand nach 20 Kriterien, das kostet Zeit. Können klassische ML-Modelle diese Bewertung übernehmen? Und helfen Trainingsdaten, die ein Sprachmodell erzeugt?</p>
+      </section>
+
+      <section class="project-section">
+        <h2 data-i18n="thHowH">Aufbau</h2>
+        <ol class="flow">
+          <li><strong data-i18n="thF1T">Daten</strong><span data-i18n="thF1S">2.591 bewertete Discord-Nachrichten</span></li>
+          <li><strong data-i18n="thF2T">Embeddings</strong><span data-i18n="thF2S">Mehrsprachiges Sentence-Transformer-Modell</span></li>
+          <li><strong data-i18n="thF3T">Synthetische Daten</strong><span data-i18n="thF3S">16 Strategien mit Gemma 3, lokal über Ollama</span></li>
+          <li><strong data-i18n="thF4T">Vergleich</strong><span data-i18n="thF4S">Vier ML-Modelle und zwei einfache Baselines</span></li>
+        </ol>
+      </section>
+
+      <section class="project-section">
+        <h2 data-i18n="thResH">Ergebnis</h2>
+        <p data-i18n="thRes1">Die synthetischen Daten haben geschadet: In allen 16 Strategien wurden alle vier ML-Modelle im Schnitt schlechter. Am stabilsten blieb die ordinale logistische Regression, die die Reihenfolge der Notenstufen berücksichtigt.</p>
+        <figure class="chart">
+          <figcaption data-i18n="thC2">So viel größer wird der Fehler mit synthetischen Daten</figcaption>
+          <table>
+            <tr><th scope="row" data-i18n="thM1b">Ordinale log. Regression</th><td class="bar"><i class="range" style="margin-left:1.7%;width:2.7%"></i></td><td class="val"><span data-num="2.8" data-suffix="%" data-plus>+2,8%</span> <span data-i18n="thTo">bis</span> <span data-num="7.1" data-suffix="%" data-plus>+7,1%</span></td></tr>
+            <tr><th scope="row" data-i18n="thM2">Random Forest</th><td class="bar"><i class="range" style="margin-left:2.2%;width:16.4%"></i></td><td class="val"><span data-num="3.5" data-suffix="%" data-plus>+3,5%</span> <span data-i18n="thTo">bis</span> <span data-num="29.8" data-suffix="%" data-plus>+29,8%</span></td></tr>
+            <tr><th scope="row" data-i18n="thM3">Ridge-Regression</th><td class="bar"><i class="range" style="margin-left:6.1%;width:89.1%"></i></td><td class="val"><span data-num="9.7" data-suffix="%" data-plus>+9,7%</span> <span data-i18n="thTo">bis</span> <span data-num="152.2" data-suffix="%" data-plus>+152,2%</span></td></tr>
+            <tr><th scope="row" data-i18n="thM4">Lineare SVM</th><td class="bar"><i class="range" style="margin-left:5.6%;width:90.8%"></i></td><td class="val"><span data-num="9.0" data-suffix="%" data-plus>+9,0%</span> <span data-i18n="thTo">bis</span> <span data-num="154.3" data-suffix="%" data-plus>+154,3%</span></td></tr>
+          </table>
+          <p class="project-note" data-i18n="thC2n">Spanne von der besten zur schlechtesten der drei Strategien, die auf allen sechs Folds gelaufen sind, verglichen mit denselben Folds ohne synthetische Daten. Der linke Rand steht für 0 %.</p>
+        </figure>
+        <p data-i18n="thRes2">Genauso wichtig: Wer immer nur die häufigste Note vorhersagt, liegt im Schnitt näher dran als jedes ML-Modell. Der Grund sind die Daten. Bei 14 von 20 Kriterien haben über 95 % der Nachrichten dieselbe Note. Einen Vorteil hatte das beste ML-Modell dort, wo die Noten stärker streuen, etwa bei „Fachliches Eingehen“ (Fehler 0,379 statt 0,433).</p>
+        <figure class="chart">
+          <figcaption data-i18n="thC1">Mittlerer Fehler ohne synthetische Daten (MAE, kleiner ist besser)</figcaption>
+          <table>
+            <tr><th scope="row" data-i18n="thM0">Mehrheits-Baseline</th><td class="bar"><i class="base" style="width:61.3%"></i></td><td class="val"><span data-num="0.076" data-suffix="">0,076</span></td></tr>
+            <tr><th scope="row" data-i18n="thM1">Ordinale log. Regression*</th><td class="bar"><i class="" style="width:82.3%"></i></td><td class="val"><span data-num="0.102" data-suffix="">0,102</span></td></tr>
+            <tr><th scope="row" data-i18n="thM2">Random Forest</th><td class="bar"><i class="" style="width:86.3%"></i></td><td class="val"><span data-num="0.107" data-suffix="">0,107</span></td></tr>
+            <tr><th scope="row" data-i18n="thM3">Ridge-Regression</th><td class="bar"><i class="" style="width:96.8%"></i></td><td class="val"><span data-num="0.120" data-suffix="">0,120</span></td></tr>
+            <tr><th scope="row" data-i18n="thM4">Lineare SVM</th><td class="bar"><i class="" style="width:100.0%"></i></td><td class="val"><span data-num="0.124" data-suffix="">0,124</span></td></tr>
+          </table>
+          <p class="project-note" data-i18n="thC1n">Skala von −3 bis +3, sechsfache Kreuzvalidierung. * Mittel über 19 statt 20 Kriterien.</p>
+        </figure>
+      </section>
+
+      <section class="project-section">
+        <h2 data-i18n="thWhyH">Warum die LLM-Daten geschadet haben</h2>
+        <p data-i18n="thWhyIntro">Meine Erklärungen aus der Arbeit:</p>
+        <ul>
+          <li data-i18n="thW1">Das Modell schreibt formal und fehlerfrei, Studierende schreiben „ok mach ich“</li>
+          <li data-i18n="thW2">Der Unterschied zwischen zwei Notenstufen ist für das Sprachmodell unscharf, die erzeugten Noten sind ungenau</li>
+          <li data-i18n="thW3">Auch mit vielen Prompt-Varianten klingen die erzeugten Texte ähnlich</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2 data-i18n="thLearnH">Was ich mitnehme</h2>
+        <ul>
+          <li data-i18n="thL1">Immer zuerst gegen eine triviale Baseline messen, sonst sieht ein niedriger Fehler nach Lernen aus</li>
+          <li data-i18n="thL2">Eine Kennzahl reicht nicht: Neben dem Fehler habe ich Rangkorrelation und Quadratic Weighted Kappa ausgewertet</li>
+          <li data-i18n="thL3">Trainings- und Testdaten strikt trennen, auch beim Erzeugen neuer Daten</li>
+        </ul>
+        <div class="badges"><span class="badge">Python</span><span class="badge">scikit-learn</span><span class="badge">Sentence Transformers</span><span class="badge">Ollama</span><span class="badge">Gemma 3</span><span class="badge">pandas</span></div>
+      </section>
+
+      <nav class="project-nav">
+        <a href="index.html#projects" class="btn btn-secondary" data-i18n="projectBackToProjects">← Zurück zu Projekten</a>
+        <a href="projekt-makenow.html" class="btn btn-primary"><span data-i18n="projectNext">Nächstes Projekt:</span> <span data-i18n="nextDay">DayFlow</span></a>
+      </nav>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <ul class="footer-links">
+        <li><a href="index.html" data-i18n="navHome">Start</a></li>
+        <li><a href="cv.html" data-i18n="navCV">Lebenslauf</a></li>
+        <li><a href="kontakt.html" data-i18n="footerContact">Kontakt</a></li>
+        <li><a href="https://www.linkedin.com/in/marcel-ric/" target="_blank" rel="noopener" data-i18n="footerLinkedIn">LinkedIn</a></li>
+      </ul>
+      <div class="footer-legal">
+        <a href="impressum.html" data-i18n="footerImpressum">Impressum</a>
+        <a href="datenschutz.html" data-i18n="footerDatenschutz">Datenschutz</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

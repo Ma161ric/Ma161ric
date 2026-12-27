@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DayFlow | Marcel Richter</title>
-  <meta name="description" content="DayFlow: KI-gestützter Tagesplaner mit Aufgabenextraktion und Scheduling-Engine (React, TypeScript, Firebase).">
+  <meta name="description" content="DayFlow: Tagesplaner, der Aufgaben automatisch in freie Kalenderlücken legt (React, TypeScript, Firebase).">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23312e81'/><text x='50' y='65' font-size='48' font-weight='bold' fill='%23818cf8' text-anchor='middle' font-family='Arial, sans-serif'>MR</text></svg>">
   
   <!-- CSS -->
@@ -15,104 +15,67 @@
 
   <!-- Main Content -->
   <main class="content">
-    <article class="project-detail" data-aos="fade-up">
-      <!-- Project Header -->
+    <article class="project-detail project-wide">
       <header class="project-header">
-        <h1 data-i18n="projectMakeNowH1">DayFlow - AI-powered Day Planner</h1>
-        <p class="project-oneliner" data-i18n="projectMakeNowOneliner">Transform notes into structured daily plans with intelligent task extraction and scheduling.</p>
+        <h1 data-i18n="dfH1">DayFlow: Der Tag plant sich selbst</h1>
+        <p class="project-oneliner" data-i18n="dfOne">Ein Tagesplaner, der Aufgaben selbst in die freien Lücken des Kalenders legt.</p>
+        <dl class="project-facts">
+          <div><dt data-i18n="dfRoleL">Rolle</dt><dd data-i18n="dfRoleV">Eigenes Projekt, allein umgesetzt</dd></div>
+          <div><dt data-i18n="dfTimeL">Zeitraum</dt><dd data-i18n="dfTimeV">Seit Januar 2026</dd></div>
+          <div><dt data-i18n="dfStateL">Stand</dt><dd data-i18n="dfStateV">Live, kostenlos nutzbar</dd></div>
+          <div><dt data-i18n="dfTestsL">Tests</dt><dd data-i18n="dfTestsV">Über 400, automatisch</dd></div>
+        </dl>
       </header>
+        <figure class="project-figure"><img src="assets/projekte/dayflow-heute.webp" width="1600" height="960" class="only-light" alt="DayFlow, Ansicht Heute: laufende Aufgabe mit Restzeit und Zeitleiste des Tages" data-i18n-alt="dfShotTodayAlt"><img src="assets/projekte/dayflow-heute-dunkel.webp" width="1600" height="960" class="only-dark" alt="DayFlow, Ansicht Heute: laufende Aufgabe mit Restzeit und Zeitleiste des Tages" data-i18n-alt="dfShotTodayAlt"><figcaption data-i18n="dfShotTodayCap">Ansicht „Heute“: Was jetzt dran ist und was noch kommt. Beispieldaten.</figcaption></figure>
 
-      <!-- Ziel -->
       <section class="project-section">
-        <h2 data-i18n="projectGoalTitle">Ziel</h2>
-        <p data-i18n="projectMakeNowGoal">DayFlow hilft dir, Gedanken mühelos zu erfassen und sie in umsetzbare Pläne umzuwandeln. Mit AI-gestützter Extraktion und intelligenter Planung erstellt es realistische Tagesplans, die du tatsächlich schaffen kannst. Das MVP fokussiert auf Kern-Funktionen: Inbox-Erfassung, AI-Extraktion, Review & Bestätigung, und intelligente tägliche Planung (1 Hauptaufgabe + 2 kleine Aufgaben).</p>
+        <h2 data-i18n="dfProblemH">Problem</h2>
+        <p data-i18n="dfProblem">To-do-Listen sagen, was ansteht, aber nicht, wann es in den Tag passt. DayFlow nimmt freie Notizen oder Sprache, macht daraus Aufgaben und Termine und legt die Aufgaben in die Lücken zwischen den Kalenderterminen.</p>
+        <p data-i18n="dfBefore">Der Vorgänger war eine Flutter-App mit derselben Idee, an der ich von Juni bis November 2025 gearbeitet habe. DayFlow ist der Neubau mit React und TypeScript.</p>
       </section>
 
-      <!-- Kern-Features -->
       <section class="project-section">
-        <h2 data-i18n="projectMakeNowCoreFeatures">Kern-Features</h2>
+        <h2 data-i18n="dfHowH">So funktioniert es</h2>
+        <ol class="flow">
+          <li><strong data-i18n="dfF1T">Notiz oder Sprache</strong><span data-i18n="dfF1S">„Morgen Übungsblatt, etwa 1,5 Stunden“</span></li>
+          <li><strong data-i18n="dfF2T">KI schlägt vor</strong><span data-i18n="dfF2S">Sprachmodell liefert Aufgabe oder Termin als JSON</span></li>
+          <li><strong data-i18n="dfF3T">Nutzer bestätigt</strong><span data-i18n="dfF3S">Ohne Bestätigung wird nichts übernommen</span></li>
+          <li><strong data-i18n="dfF4T">Planer legt ein</strong><span data-i18n="dfF4S">Fester Algorithmus sucht die passende Lücke</span></li>
+        </ol>
+        <figure class="project-figure"><img src="assets/projekte/dayflow-assistent.webp" width="1600" height="960" loading="lazy" alt="DayFlow-Assistent: Aus einer Chatnachricht werden Vorschläge für eine Aufgabe und einen Termin" data-i18n-alt="dfShotChatAlt"><figcaption data-i18n="dfShotChatCap">Der Assistent macht aus einem Satz eine Aufgabe und einen Termin.</figcaption></figure>
+      </section>
+
+      <section class="project-section">
+        <h2 data-i18n="dfDecisionH">Wichtigste Entscheidung: Die KI plant nicht</h2>
+        <p data-i18n="dfDecision1">Das Sprachmodell versteht nur den Text. Wann etwas stattfindet, entscheidet ein eigener Algorithmus: Er sortiert nach Frist und Wichtigkeit, hält Puffer zu Terminen ein, begrenzt die geplante Zeit pro Tag und teilt lange Aufgaben auf, wenn keine Lücke groß genug ist.</p>
+        <p data-i18n="dfDecision2">Der Planer kommt ohne Netzwerk und Zufall aus. Gleiche Eingaben ergeben immer denselben Plan, deshalb lässt er sich gut testen, auch mit Zeitumstellung und Zeitzonen.</p>
+        <figure class="project-figure"><img src="assets/projekte/dayflow-woche.webp" width="1600" height="1147" loading="lazy" alt="Wochenansicht: Aufgaben liegen in den Lücken zwischen Terminen" data-i18n-alt="dfShotWeekAlt"><figcaption data-i18n="dfShotWeekCap">Gelb sind Termine, grau die Aufgaben, die der Planer in die Lücken gelegt hat. Beispieldaten.</figcaption></figure>
+      </section>
+
+      <section class="project-section">
+        <h2 data-i18n="dfTechH">Technik</h2>
         <ul>
-          <li data-i18n="projectMakeNowFeatureInbox"><strong>Inbox Capture</strong> - Schreib Notizen natürlich, ohne Formulare</li>
-          <li data-i18n="projectMakeNowFeatureAI"><strong>AI Extraction</strong> - Groq-powered AI extrahiert Aufgaben, Events und Ideen automatisch</li>
-          <li data-i18n="projectMakeNowFeatureReview"><strong>Review & Confirm</strong> - Du behältst die Kontrolle—überprüfe und bestätige alle Vorschläge</li>
-          <li data-i18n="projectMakeNowFeaturePlanning"><strong>Smart Planning</strong> - AI generiert fokussierte Tagesplans: 1 Hauptaufgabe + 2 kleine Aufgaben</li>
-          <li data-i18n="projectMakeNowFeatureSync"><strong>Real-time Sync</strong> - Firebase-powered Cloud-Sync über Geräte</li>
-          <li data-i18n="projectMakeNowFeatureAuth"><strong>Secure Auth</strong> - Email, Google und Apple Sign-in mit Firebase Authentication</li>
-          <li data-i18n="projectMakeNowFeatureTheme"><strong>Theme Support</strong> - Schöne Light und Dark Modes</li>
-          <li data-i18n="projectMakeNowFeatureResponsive"><strong>Responsive Design</strong> - Funktioniert nahtlos auf Desktop und Mobile</li>
+          <li data-i18n="dfT1">Frontend: React und TypeScript, als App installierbar und offline nutzbar (PWA)</li>
+          <li data-i18n="dfT2">Server: Vercel Functions für Kalender, KI, Spracheingabe und Push-Nachrichten</li>
+          <li data-i18n="dfT3">Daten: Firestore mit Zugriffsregeln, jedes Konto sieht nur die eigenen Daten</li>
+          <li data-i18n="dfT4">Sicherheit: Eigene KI-Schlüssel der Nutzer werden mit AES-256-GCM verschlüsselt, Kalender-Tokens bleiben auf dem Server</li>
+          <li data-i18n="dfT5">Qualität: über 400 automatische Tests, die bei jedem Pull Request laufen</li>
         </ul>
+        <div class="badges"><span class="badge">TypeScript</span><span class="badge">React</span><span class="badge">Vite</span><span class="badge">Firebase</span><span class="badge">Vercel</span><span class="badge">Google Calendar API</span><span class="badge">Groq</span><span class="badge">Vitest</span><span class="badge">GitHub Actions</span></div>
       </section>
 
-      <!-- Mein Beitrag -->
       <section class="project-section">
-        <h2 data-i18n="projectContributionTitle">Mein Beitrag</h2>
-        <ul>
-          <li data-i18n="projectMakeNowContrib1"><strong>AI-Integration</strong> - Groq API für intelligente Task-Extraktion und Duration-Estimation. Review und Bestätigung bleibt beim Nutzer</li>
-          <li data-i18n="projectMakeNowContrib2"><strong>Monorepo Architektur</strong> - Monorepo mit Core Package für Business-Logic, Scheduling Engine und Validierung. Tests mit Vitest</li>
-          <li data-i18n="projectMakeNowContrib3"><strong>Security & Cloud</strong> - Firebase Auth, Firestore für Real-time Sync, Security Headers, CSP und Firestore Rules</li>
-          <li data-i18n="projectMakeNowContrib4"><strong>Frontend</strong> - React + TypeScript Screens für Inbox, Today Planning und Daily Review</li>
-        </ul>
-      </section>
-
-      <!-- Tech Stack -->
-      <section class="project-section">
-        <h2 data-i18n="projectTechTitle">Tech Stack</h2>
-        <div class="badges">
-          <span class="badge">React</span>
-          <span class="badge">TypeScript</span>
-          <span class="badge">Vite</span>
-          <span class="badge">Firebase</span>
-          <span class="badge">Groq AI API</span>
-          <span class="badge">Vitest</span>
-          <span class="badge">Node.js</span>
-        </div>
-      </section>
-
-      <!-- Umsetzung -->
-      <section class="project-section">
-        <h2 data-i18n="projectImplementationTitle">Umsetzung</h2>
-        <p data-i18n="projectMakeNowImplArch"><strong>Architektur:</strong> Das Projekt ist als Monorepo mit npm Workspaces strukturiert. Apps/Web enthält die Vite + React Anwendung mit den Screens (Inbox, Today, Review). Packages/Core enthält die Business-Logic: Datenmodelle, Scheduling Rules, State Transitions und Validierung.</p>
-        <p data-i18n="projectMakeNowImplAI"><strong>AI & Planung:</strong> Die Groq API wird für Task-Extraktion und Duration-Estimation genutzt. Der User überprüft alle AI-Vorschläge vor der Bestätigung. Die Scheduling Engine generiert dann fokussierte Tagesplans basierend auf den bestätigten Aufgaben.</p>
-        <p data-i18n="projectMakeNowImplPersist"><strong>Persistierung:</strong> Firebase Firestore speichert Tasks und Daily Plans. Firebase Auth handhabt Sign-in. Firestore Security Rules schützen Userdaten. Real-time Sync ermöglicht nahtlose Multi-Device Experience.</p>
-        <p data-i18n="projectMakeNowImplDeploy"><strong>Deployment:</strong> Vercel hostet Frontend + Serverless APIs. Firebase hostet Auth und Firestore. Environment Variables sind konfiguriert für beide Services.</p>
-      </section>
-
-      <!-- MVP Features -->
-      <section class="project-section">
-        <h2 data-i18n="projectMakeNowMVPTitle">MVP Feature-Set</h2>
-        <ul>
-          <li data-i18n="projectMakeNowMVP1">📝 App Inbox - Freeform Text Input direkt in der App</li>
-          <li data-i18n="projectMakeNowMVP2">🤖 Note → Structure - AI extrahiert Tasks, Events, Ideas</li>
-          <li data-i18n="projectMakeNowMVP3">⏲️ Duration Estimation - AI schätzt Duration-Ranges mit Confidence</li>
-          <li data-i18n="projectMakeNowMVP4">📅 Daily Plan - 1 Focus Task + 2 Mini Tasks + Buffer</li>
-          <li data-i18n="projectMakeNowMVP5">✅ One-Tap Confirm - Erstellt Today-Liste ohne Calendar-Schreib-Zugriff</li>
-          <li data-i18n="projectMakeNowMVP6">🌙 Daily Review - Abend-Review: Done, Postponed, oder Open</li>
-        </ul>
-      </section>
-
-      <!-- Lessons Learned -->
-      <section class="project-section">
-        <h2 data-i18n="projectLessonsTitle">Lessons Learned</h2>
-        <ul>
-          <li data-i18n="projectMakeNowLesson1"><strong>Local-first ist wichtig:</strong> Auch mit Cloud-Sync sollte die App offline funktionieren.</li>
-          <li data-i18n="projectMakeNowLesson2"><strong>AI-Output braucht Bestätigung:</strong> Nutzer-Review ist essentiell für Vertrauen und Kontrollgefühl.</li>
-          <li data-i18n="projectMakeNowLesson3"><strong>Monorepo mit Workspaces skaliert gut:</strong> Separation von Core-Logic und UI ermöglicht zuverlässiges Testing.</li>
-          <li data-i18n="projectMakeNowLesson4"><strong>Fokus auf MVP-Scope:</strong> Die Beschränkung auf 1+2 Task Format macht das Planing fokussiert und realistisch.</li>
-        </ul>
-      </section>
-
-      <!-- Links -->
-      <section class="project-section">
-        <h2 data-i18n="projectLinksTitle">Links</h2>
+        <h2 data-i18n="dfLinksH">Ansehen</h2>
         <div class="project-links">
-          <a href="https://github.com/Ma161ric/make_now" class="btn btn-secondary" target="_blank" rel="noopener" data-i18n="projectRepo">Side-Project</a>
+          <a href="https://make-now.vercel.app" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="dfLive">Live-App öffnen</a>
+          <a href="https://github.com/Ma161ric/make_now" class="btn btn-secondary" target="_blank" rel="noopener" data-i18n="dfCode">Code auf GitHub</a>
         </div>
+        <p class="project-note" data-i18n="dfLiveNote">Die Live-App braucht ein kostenloses Konto. Die Bilder oben zeigen die echte Oberfläche mit Beispieldaten.</p>
       </section>
 
-      <!-- Navigation -->
       <nav class="project-nav">
         <a href="index.html#projects" class="btn btn-secondary" data-i18n="projectBackToProjects">← Zurück zu Projekten</a>
-        <a href="kontakt.html" class="btn btn-primary" data-i18n="projectContactCTA">Kontakt</a>
+        <a href="projekt-raid.html" class="btn btn-primary"><span data-i18n="projectNext">Nächstes Projekt:</span> <span data-i18n="nextRaid">RAID-Simulation</span></a>
       </nav>
     </article>
   </main>
