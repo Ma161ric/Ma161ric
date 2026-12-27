@@ -1174,6 +1174,8 @@ Object.assign(translations.en, {
 // Weitere GitHub-Projekte auf der Startseite
 Object.assign(translations.de, {
  "reposTitle": "Weitere Projekte auf GitHub",
+ "repoYugiWebTitle": "Yu-Gi-Oh! im Browser spielen",
+ "repoYugiWebText": "Spielbare Webversion des Uni-Projekts, neu gebaut: gegen den Computer oder zu zweit, direkt im Browser. MVC mit reinen Funktionen für die Regeln, 500 automatische Testpartien.",
  "repoYugiTitle": "Yu-Gi-Oh! in Scala",
  "repoYugiText": "Kartenspiel für zwei Spieler aus der Vorlesung Software Engineering, zu zweit entwickelt. Bedienung über Terminal und grafische Oberfläche, Aufbau nach MVC mit Dependency Injection. Mein Schwerpunkt: Speichern als XML und JSON, Tests und CI.",
  "repoVpnTitle": "HTWG VPN Connect",
@@ -1182,6 +1184,8 @@ Object.assign(translations.de, {
 
 Object.assign(translations.en, {
  "reposTitle": "More projects on GitHub",
+ "repoYugiWebTitle": "Play Yu-Gi-Oh! in the browser",
+ "repoYugiWebText": "Playable web version of the university project, rebuilt from scratch: against the computer or with two players, right in the browser. MVC with pure functions for the rules, 500 automated test games.",
  "repoYugiTitle": "Yu-Gi-Oh! in Scala",
  "repoYugiText": "Two-player card game from the software engineering course, built in a team of two. Terminal and graphical interface, MVC architecture with dependency injection. My focus: saving as XML and JSON, tests and CI.",
  "repoVpnTitle": "HTWG VPN Connect",
