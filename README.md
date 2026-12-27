@@ -1,42 +1,23 @@
 # Hallo, ich bin Marcel
 
-🎓 Masterstudent Informatik an der LMU München  
-🎓 B.Sc. Angewandte Informatik (Vertiefung: Embedded Systems), HTWG Konstanz  
-📍 München, Deutschland  
+Ich entwickle Software nah an der Hardware: Firmware für NAND-Flash-Controller, Mikrocontroller in C und Assembler, parallele Systeme.
 
-## Kurzprofil
+- **Studium:** M.Sc. Informatik an der LMU München, davor B.Sc. Angewandte Informatik an der HTWG Konstanz (Vertiefung Embedded Systems)
+- **Erfahrung:** 1,5 Jahre Firmware bei Hyperstone, Tutor für Digitaltechnik
+- **Suche:** Werkstudentenstelle in München, bis 16 Stunden pro Woche
 
-Ich interessiere mich für hardwarenahe Software, zuverlässige Systeme und Kommunikation zwischen Geräten. In meinem Portfolio zeige ich Projekte, die ich im Studium und in eigenen Arbeiten umgesetzt habe.
+**[Portfolio](https://ma161ric.github.io/Ma161ric/)** · **[LinkedIn](https://www.linkedin.com/in/marcel-ric/)**
 
-## Schwerpunkte
+## Projekte
 
-- Embedded Entwicklung mit C und C++
-- Sensorik und Peripherie anbinden und auswerten
-- Interrupts, Timer, Zustandsmaschinen und Timing
-- Grundlagen digitaler Systeme und Mikroprozessortechnik
-- Embedded Linux Grundlagen, Tooling und Debugging
+| Projekt | Worum es geht | Technik |
+|---|---|---|
+| [DayFlow](https://github.com/Ma161ric/make_now) ([live](https://make-now.vercel.app)) | Tagesplaner, der Aufgaben selbst in die freien Lücken des Kalenders legt. Über 400 automatische Tests. | React, TypeScript, Firebase |
+| [Bachelorarbeit](https://ma161ric.github.io/Ma161ric/projekt-bachelorarbeit.html) | ML-Modelle bewerten Chatnachrichten. Ergebnis: Zusätzliche Trainingsdaten von einem LLM haben geschadet. | Python, scikit-learn, Ollama |
+| [Automatic Light Controller](https://ma161ric.github.io/Ma161ric/projekt-iot.html) | Lichtsteuerung nach Umgebungshelligkeit, Sensordaten per MQTT | Arduino Nano, MicroPython |
+| [Yu-Gi-Oh! in Scala](https://github.com/Ma161ric/YuGiOh) | Kartenspiel mit Terminal und grafischer Oberfläche, zu zweit entwickelt | Scala 3, Guice, ScalaTest |
+| [HTWG VPN Connect](https://github.com/Ma161ric/HTWG_VPN) | Hochschul-VPN per Doppelklick, Einmalcode inklusive | PowerShell, Python |
 
-## 🛠️ Technologien & Tools
+## Womit ich arbeite
 
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![VHDL](https://img.shields.io/badge/VHDL-FFA500?style=flat)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![VS%20Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-
-## 📚 Projekte
-
-- **IoT Projekt**: Sensorwerte erfassen und übertragen. Fokus auf robuste Kommunikation und saubere Struktur.
-- **Embedded Systems Projekt**: Hardwarenahe Anwendung mit definiertem Timing. Fokus auf Interrupts, Timer und Zustandsmaschine.
-- **Temperatursensor & Bus-Kommunikation**: Temperaturdaten erfassen und zwischen Knoten austauschen. Fokus auf Nachrichtenformat und Logging.
-
-## 🔗 Links
-
-- LinkedIn: https://www.linkedin.com/in/marcel-ric/
-- Portfolio: https://Ma161ric.github.io/Ma161ric
-
-## 📈 GitHub Statistiken
-
-![ma161ric's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ma161ric&show_icons=true&theme=default)
+C, C++, Python, Assembler, VHDL, Java, Scala, TypeScript, Linux, Git
