@@ -12,7 +12,7 @@ Ich entwickle Software nah an der Hardware: Firmware für NAND-Flash-Controller,
 
 | Projekt | Worum es geht | Technik |
 |---|---|---|
-| [DayFlow](https://github.com/Ma161ric/make_now) ([live](https://make-now.vercel.app)) | Tagesplaner, der Aufgaben selbst in die freien Lücken des Kalenders legt. Über 400 automatische Tests. | React, TypeScript, Firebase |
+| [DayFlow](https://github.com/Ma161ric/make_now) ([Demo](https://ma161ric.github.io/make_now/), [live](https://make-now.vercel.app)) | Tagesplaner, der Aufgaben selbst in die freien Lücken des Kalenders legt. Über 400 automatische Tests. | React, TypeScript, Firebase |
 | [Bachelorarbeit](https://ma161ric.github.io/Ma161ric/projekt-bachelorarbeit.html) | ML-Modelle bewerten Chatnachrichten. Ergebnis: Zusätzliche Trainingsdaten von einem LLM haben geschadet. | Python, scikit-learn, Ollama |
 | [Automatic Light Controller](https://ma161ric.github.io/Ma161ric/projekt-iot.html) | Lichtsteuerung nach Umgebungshelligkeit, Sensordaten per MQTT | Arduino Nano, MicroPython |
 | [Yu-Gi-Oh! im Browser](https://github.com/Ma161ric/YuGiOh-Web) ([spielen](https://ma161ric.github.io/YuGiOh-Web/)) | Webversion des Uni-Projekts mit Computergegner, neu gebaut | Scala 3, Scala.js |
