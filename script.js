@@ -915,7 +915,7 @@ Object.assign(translations.en, {
 // Stand FlowCV-Export 11/2026
 Object.assign(translations.de, {
  "heroLead": "Ich entwickle Software nah an der Hardware: Firmware für NAND-Flash-Controller, Mikrocontroller in C und Assembler, parallele Systeme. Im Master an der LMU vertiefe ich Systems und Security.",
- "heroStatus": "Ab sofort verfügbar · Werkstudent in München, bis 16 h/Woche",
+ "heroStatus": "Ab sofort verfügbar · Vollzeit oder als Werkstudent",
  "focus1Text": "1,5 Jahre Firmware für NAND-Flash-Controller bei Hyperstone: Simulation, RAID, Cross-Compilation. Dazu Mikrocontroller in C und Assembler aus den Embedded-Laboren.",
  "focus3Text": "Program Analysis for Security im Master, dazu Grundlagen in Kryptographie, Secure Coding, Fuzzing und Pentesting.",
  "expWsTitle": "Werkstudent Software/Firmware",
@@ -938,7 +938,7 @@ Object.assign(translations.de, {
  "skRowSec": "Security",
  "skRowSecSub": "Grundlagen",
  "skRowTools": "Tools",
- "ctaText": "Ich suche ab sofort eine Werkstudentenstelle in München (bis 16 h/Woche), gerne in IT, Softwareentwicklung, Embedded oder Security.",
+ "ctaText": "Ich bin ab sofort offen für Vollzeitstellen in München, Konstanz, der Schweiz, Kopenhagen, Stockholm oder Oslo und für Werkstudentenstellen in München (bis 16 h/Woche). Für eine Vollzeitstelle würde ich meinen Master pausieren. Mich interessieren Embedded Software, Softwareentwicklung und Security.",
  "cvMscDate": "04/2026 – 09/2028 (vsl.)",
  "cvMscText": "Schwerpunkt auf parallelen und verteilten Systemen sowie IT-Security. Module (Auswahl, teils laufend):",
  "cvBsc1": "Bachelorarbeit: ML-Pipeline zur Bewertung von Chatnachrichten (scikit-learn, Sentence Transformers, synthetische Daten mit Gemma 3 via Ollama)",
@@ -950,7 +950,7 @@ Object.assign(translations.de, {
 });
 Object.assign(translations.en, {
  "heroLead": "I build software close to the hardware: firmware for NAND flash controllers, microcontrollers in C and assembly, parallel systems. In my Master's at LMU Munich I'm going deeper into systems and security.",
- "heroStatus": "Available now · working student in Munich, up to 16 h/week",
+ "heroStatus": "Available now · full-time or as a working student",
  "focus1Text": "1.5 years of firmware for NAND flash controllers at Hyperstone: simulation, RAID, cross-compilation. Plus microcontrollers in C and assembly from the embedded labs.",
  "focus3Text": "Program Analysis for Security in my Master's, plus basics in cryptography, secure coding, fuzzing and pentesting.",
  "expWsTitle": "Working Student, Software/Firmware",
@@ -973,7 +973,7 @@ Object.assign(translations.en, {
  "skRowSec": "Security",
  "skRowSecSub": "Fundamentals",
  "skRowTools": "Tools",
- "ctaText": "I'm looking for a working-student role in Munich starting now (up to 16 h/week), ideally in IT, software development, embedded or security.",
+ "ctaText": "I'm open to full-time roles in Munich, Konstanz, Switzerland, Copenhagen, Stockholm or Oslo, and to working-student positions in Munich (up to 16 h/week), starting now. For a full-time role, I would pause my Master's. I'm interested in embedded software, software development and security.",
  "cvMscDate": "04/2026 – 09/2028 (expected)",
  "cvMscText": "Focus on parallel and distributed systems and IT security. Modules (selection, some in progress):",
  "cvBsc1": "Thesis: ML pipeline for rating chat messages (scikit-learn, Sentence Transformers, synthetic data with Gemma 3 via Ollama)",

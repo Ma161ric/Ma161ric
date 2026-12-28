@@ -4,7 +4,7 @@ Ich entwickle Software nah an der Hardware: Firmware für NAND-Flash-Controller,
 
 - **Studium:** M.Sc. Informatik an der LMU München, davor B.Sc. Angewandte Informatik an der HTWG Konstanz (Vertiefung Embedded Systems)
 - **Erfahrung:** 1,5 Jahre Firmware bei Hyperstone, Tutor für Digitaltechnik
-- **Suche:** Werkstudentenstelle in München, bis 16 Stunden pro Woche
+- **Suche:** Vollzeitstelle in München, Konstanz, der Schweiz, Kopenhagen, Stockholm oder Oslo, oder Werkstudentenstelle in München (bis 16 Stunden pro Woche)
 
 **[Portfolio](https://ma161ric.github.io/Ma161ric/)** · **[LinkedIn](https://www.linkedin.com/in/marcel-ric/)**
 
